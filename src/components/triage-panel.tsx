@@ -59,6 +59,33 @@ export default function TriagePanel({ request, onAction }: TriagePanelProps) {
         </div>
       </div>
 
+      <div className="mt-6 rounded-2xl bg-slate-50 p-4">
+        <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">
+          Original request
+        </p>
+        <p className="mt-3 whitespace-pre-wrap text-sm leading-6 text-slate-700">
+          {request.description}
+        </p>
+        <div className="mt-4 grid gap-3 sm:grid-cols-2">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">
+              Amount or impact
+            </p>
+            <p className="mt-1 text-sm leading-6 text-slate-700">
+              {request.impact}
+            </p>
+          </div>
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">
+              Deadline
+            </p>
+            <p className="mt-1 text-sm font-semibold text-slate-950">
+              {formatDate(request.deadline)}
+            </p>
+          </div>
+        </div>
+      </div>
+
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         <div className="space-y-4">
           <div className="rounded-2xl bg-slate-50 p-4">
